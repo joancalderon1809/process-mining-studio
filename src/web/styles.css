@@ -37,7 +37,7 @@ input[type=range] { accent-color: var(--flow); }
 .node.end rect { fill: var(--ink); }
 .node.end .name { fill: #fff; font-size: 12.5px; }
 .tag { pointer-events: auto; cursor: pointer; outline: none; }
-.tag rect { fill: var(--ground); }
+.tag rect { fill: transparent; }
 .tag text { font-size: 12px; font-weight: 650; fill: var(--ink); }
 .tag:hover rect, .tag[aria-pressed=true] rect { fill: var(--ink); }
 .tag:hover text, .tag[aria-pressed=true] text { fill: #fff; }
