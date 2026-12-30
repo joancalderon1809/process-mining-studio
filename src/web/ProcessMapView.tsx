@@ -150,7 +150,7 @@ export function ProcessMapView({ log, map, metric, focus, onFocus }: { log: Even
         <input ref={slider} type="range" min="0" max="0.9999" step="0.0001" defaultValue="0.25" aria-label="Momento del registro" onInput={(e) => (progress.current = Number(e.currentTarget.value))} />
         <output ref={clock} />
         <label className="speed">Velocidad
-          <select value={speed} onChange={(e) => setSpeed(Number(e.target.value))}><option value="0.5">0,5×</option><option value="1">1×</option><option value="3">3×</option></select>
+          <select value={speed} onChange={(e) => setSpeed(Number(e.target.value))}><option value="0.5">0.5×</option><option value="1">1×</option><option value="3">3×</option></select>
         </label>
       </div>
     </div>

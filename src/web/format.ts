@@ -8,7 +8,7 @@ export const cases = (n: number) => `${count(n)} ${n === 1 ? 'caso' : 'casos'}`
 
 export function span(ms: number): string {
   const minutes = ms / 60_000
-  const show = (value: number, unit: string) => `${value < 10 ? (Math.round(value * 10) / 10).toString().replace('.', ',') : Math.round(value)} ${unit}`
+  const show = (value: number, unit: string) => `${value < 10 ? (Math.round(value * 10) / 10) : Math.round(value)} ${unit}`
   if (minutes < 60) return show(Math.round(minutes), 'min')
   if (minutes < 48 * 60) return show(minutes / 60, 'h')
   return show(minutes / 1440, 'días')
